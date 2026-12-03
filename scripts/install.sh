@@ -168,11 +168,11 @@ if ! command -v php >/dev/null 2>&1; then
                     sudo dnf install -y php-cli php-pdo ffmpeg
                 fi
             else
-                die "PHP not found and no supported package manager. Install PHP (>= 8.1) manually and re-run."
+                die "PHP not found and no supported package manager. Install PHP (>= 8.4.1) manually and re-run."
             fi
             ;;
     esac
-    command -v php >/dev/null 2>&1 || die "PHP install failed. Install PHP (>= 8.1) manually and re-run."
+    command -v php >/dev/null 2>&1 || die "PHP install failed. Install PHP (>= 8.4.1) manually and re-run."
 fi
 
 php -r 'exit(extension_loaded("pdo_sqlite") ? 0 : 1);' 2>/dev/null \

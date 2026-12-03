@@ -17,8 +17,8 @@ uploads
 .env
 .env.local
 
-# caches
-cache
+# caches (app runtime cache only; vendor/*/cache is bundled)
+/cache/
 
 # opencode agent tooling — never pushed
 .opencode/

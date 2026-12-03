@@ -92,7 +92,7 @@ where php >nul 2>nul || (
     powershell -NoProfile -Command "winget install --id PHP.PHP -e --accept-package-agreements --accept-source-agreements" >nul 2>nul
     set "PATH=%ProgramFiles%\PHP;%PATH%"
     where php >nul 2>nul || (
-        echo [videohub ERROR] PHP not found. Install PHP ^(>= 8.1^) from https://windows.php.net/download, add it to PATH, and re-run.
+        echo [videohub ERROR] PHP not found. Install PHP ^(>= 8.4.1^) from https://windows.php.net/download, add it to PATH, and re-run.
         exit /b 1
     )
 )

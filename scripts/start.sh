@@ -16,7 +16,7 @@ PORT="${PORT:-3000}"
 WORKERS="${PHP_WORKERS:-4}"
 
 command -v php >/dev/null 2>&1 || {
-    echo "[videohub ERROR] PHP not found. Install PHP (>= 8.1) with pdo_sqlite and re-run." >&2
+    echo "[videohub ERROR] PHP not found. Install PHP (>= 8.4.1) with pdo_sqlite and re-run." >&2
     exit 1
 }
 
