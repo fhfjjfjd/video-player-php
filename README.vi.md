@@ -11,11 +11,11 @@ phải cài database riêng.
 ## Tính năng
 
 - Xem video công khai mà không cần đăng nhập
-- Đăng ký / đăng nhập để tải video lên và quản lý video của mình (đăng ký bắt buộc có email Gmail — email phải kết thúc bằng `@gmail.com`; đăng nhập nhận Gmail hoặc username)
+- Đăng ký / đăng nhập để tải video lên và quản lý video của mình (đăng ký cần một địa chỉ email hợp lệ; đăng nhập nhận email hoặc username)
 - Trang tải video riêng (`/upload`) và trang quản lý "Video của tôi" (`/my-videos`) — việc tải lên không còn nằm trong cửa sổ modal trên trang chủ; trên "Video của tôi" bạn có thể xóa, ẩn hoặc hiện các video do mình tải lên
 - Ẩn video để gỡ nó khỏi thư viện công khai: video ẩn biến mất khỏi trang chủ, tìm kiếm và JSON API với mọi người, vẫn hiển thị với chủ sở hữu (và admin) trên trang "Video của tôi", và có thể hiện lại bất cứ lúc nào. Người không phải chủ sở hữu nhận mã lỗi 404 ở trang xem, API và cả luồng media
 - Chỉ chủ sở hữu mới xóa, ẩn hoặc hiện được video — quyền được kiểm tra bằng Symfony Security (voter + access decision manager), và tài khoản có vai trò `admin` trong database (cột `users.role`) có thể thao tác trên mọi video
-- Xác thực email khi đăng ký: đăng ký sẽ gửi một mã xác thực gồm 6 chữ số tới địa chỉ Gmail, phải nhập mã này trên màn hình xác nhận trước khi tài khoản được tạo (mã có hiệu lực 10 phút, hỗ trợ gửi lại mã)
+- Xác thực email khi đăng ký: đăng ký sẽ gửi một mã xác thực gồm 6 chữ số tới địa chỉ email, phải nhập mã này trên màn hình xác nhận trước khi tài khoản được tạo (mã có hiệu lực 10 phút, hỗ trợ gửi lại mã)
 - Các tài khoản cũ chưa từng xác thực phải xác thực email khi đăng nhập
 - Hình ảnh thu nhỏ (thumbnail): tự động trích xuất bằng FFmpeg khi tải lên, hoặc ảnh tùy chỉnh
 - Giao diện dark kiểu streaming đáp ứng với nhận diện thương hiệu gradient emerald → teal → cyan
@@ -35,7 +35,7 @@ phải cài database riêng.
 
 ## Công nghệ
 
-- PHP 8.1+ — ứng dụng render phía server thuần PHP, không framework frontend, không bước build
+- PHP 8.4.1+ — ứng dụng render phía server thuần PHP, không framework frontend, không bước build
 - SQLite qua PDO — không cần cài database riêng (`data.db`)
 - Các component Symfony: `validator` (xác thực dữ liệu), `rate-limiter` (giới hạn theo IP), `cache` (cache danh sách video dùng chung + lưu trữ rate limiter), `security-core` (voter + phân quyền theo vai trò)
 - PHPMailer gửi email qua SMTP
@@ -117,7 +117,7 @@ HOST=0.0.0.0 PORT=3000 PHP_WORKERS=8 bash scripts/start.sh
 
 Yêu cầu:
 
-- PHP 8.1+ có extension `pdo_sqlite` (SQLite đi kèm, không cần cài database riêng)
+- PHP 8.4.1+ có extension `pdo_sqlite` (SQLite đi kèm, không cần cài database riêng)
 - `ffmpeg` trong PATH để tự trích xuất thumbnail (tùy chọn — thumbnail tùy chỉnh vẫn hoạt động nếu không có)
 - Dependencies PHP được bundle sẵn trong `vendor/` — không cần Composer lúc chạy
 

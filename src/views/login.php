@@ -6,7 +6,7 @@ $username = isset($_GET['username']) ? (string)$_GET['username'] : '';
     <h1>Đăng nhập</h1>
     <form method="post" action="/login" class="auth-form" id="login-form">
       <label class="field">
-        <span>Gmail hoặc username</span>
+        <span>Email hoặc username</span>
         <input type="text" name="username" value="<?= e($username) ?>" required autofocus autocomplete="username">
       </label>
       <label class="field">

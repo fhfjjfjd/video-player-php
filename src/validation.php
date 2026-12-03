@@ -74,11 +74,9 @@ function register_constraints(): array {
             ),
         ],
         'email' => [
-            new Assert\Type(type: 'string', message: 'Email phải là tài khoản Gmail hợp lệ (…@gmail.com).'),
-            new Assert\Regex(
-                pattern: '/^[^@\s]+@gmail\.com$/i',
-                message: 'Email phải là tài khoản Gmail hợp lệ (…@gmail.com).',
-            ),
+            new Assert\Type(type: 'string', message: 'Email không hợp lệ.'),
+            new Assert\NotBlank(message: 'Email không được để trống.'),
+            new Assert\Email(message: 'Email không hợp lệ.'),
         ],
         'password' => [
             ...not_blank('Password phải có ít nhất 6 ký tự.'),
@@ -90,9 +88,9 @@ function register_constraints(): array {
 /** Constraints for POST /api/login. */
 function login_constraints(): array {
     return [
-        'username' => not_blank('Thiếu Gmail/username hoặc password.'),
+        'username' => not_blank('Thiếu email/username hoặc password.'),
         'password' => [
-            ...not_blank('Thiếu Gmail/username hoặc password.'),
+            ...not_blank('Thiếu email/username hoặc password.'),
             new Assert\Length(min: 6, minMessage: 'Password phải có ít nhất 6 ký tự.'),
         ],
     ];

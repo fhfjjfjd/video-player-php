@@ -13,9 +13,9 @@ $email    = isset($_GET['email']) ? (string)$_GET['email'] : '';
         <small>3–32 ký tự chữ, số hoặc gạch dưới.</small>
       </label>
       <label class="field">
-        <span>Gmail</span>
+        <span>Email</span>
         <input type="email" name="email" value="<?= e($email) ?>" required autocomplete="email">
-        <small>Phải là tài khoản Gmail (…@gmail.com) — mã xác thực sẽ được gửi tới đây.</small>
+        <small>Mã xác thực sẽ được gửi tới địa chỉ email này.</small>
       </label>
       <label class="field">
         <span>Password</span>

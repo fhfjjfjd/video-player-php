@@ -11,11 +11,11 @@ database to install.
 ## Features
 
 - Watch videos publicly without logging in
-- Register / log in to upload videos and manage your own uploads (registration requires a Gmail address — the email must end in `@gmail.com`; login accepts your Gmail or username)
+- Register / log in to upload videos and manage your own uploads (registration requires a valid email address; login accepts your email or username)
 - Dedicated upload page (`/upload`) and a "My videos" management page (`/my-videos`) — uploading no longer lives in a modal on the home page; on "My videos" you can delete, hide or show your own uploads
 - Hide a video to remove it from the public library: it disappears from the home page, search and the JSON API for everyone, stays visible to its owner (and admins) on the "My videos" page, and can be shown again any time. Non-owners get a 404 on the watch page, the API and media streaming
 - Only the owner can delete, hide or unhide a video — authorization is enforced by the Symfony Security component (voters + access decision manager), and accounts marked `admin` in the database (`users.role`) can act on any video
-- Email verification on registration: registering sends a 6-digit verification code to the Gmail address, which must be entered on the confirmation screen before the account is created (codes expire after 10 minutes, resend supported)
+- Email verification on registration: registering sends a 6-digit verification code to the email address, which must be entered on the confirmation screen before the account is created (codes expire after 10 minutes, resend supported)
 - Existing accounts that were never verified must verify their email when logging in
 - Video thumbnails: automatic extraction with FFmpeg on upload, or a custom image
 - Responsive dark streaming-style UI with a cinematic emerald → teal → cyan gradient brand
@@ -35,7 +35,7 @@ database to install.
 
 ## Tech Stack
 
-- PHP 8.1+ — pure server-rendered app, no frontend framework, no build step
+- PHP 8.4.1+ — pure server-rendered app, no frontend framework, no build step
 - SQLite via PDO — no separate database to install (`data.db`)
 - Symfony components: `validator` (payload validation), `rate-limiter` (per-IP limits), `cache` (shared video-list cache + rate-limiter storage), `security-core` (voters + role-based authorization)
 - PHPMailer for outbound email over SMTP
@@ -135,7 +135,7 @@ HOST=0.0.0.0 PORT=3000 PHP_WORKERS=8 bash scripts/start.sh
 
 Requirements:
 
-- PHP 8.1+ with the `pdo_sqlite` extension (SQLite is embedded, no separate
+- PHP 8.4.1+ with the `pdo_sqlite` extension (SQLite is embedded, no separate
   database to install)
 - `ffmpeg` on PATH for automatic thumbnail extraction (optional — custom
   thumbnails still work without it)

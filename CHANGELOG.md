@@ -6,6 +6,29 @@ release workflow is defined in `AGENTS.md`.
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-03
+
+### Changed
+
+- Registration now accepts any valid email address; the Gmail-only requirement
+  and Gmail-specific UI and error wording were removed. Existing accounts,
+  email verification and standard login continue to work unchanged.
+
+### Fixed
+
+- Restored the missing `symfony/cache` and `psr/cache` directories in the
+  bundled `vendor/` tree so a fresh clone runs without Composer; narrowed
+  `.gitignore` so only the app's root `/cache/` directory is ignored.
+- Documented the real runtime requirement as PHP 8.4.1+ (required by the
+  bundled Symfony components) and aligned `composer.json`, both README files
+  and the start/install scripts with it.
+
+### Security
+
+- Updated `symfony/security-core` to 7.4.25 and `symfony/validator` to 8.1.13
+  to address CVE-2026-133753 and CVE-2026-123125, and regenerated the bundled
+  `vendor/` tree.
+
 ## [1.2.0] - 2026-08-14
 
 ### Added

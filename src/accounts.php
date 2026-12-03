@@ -26,7 +26,7 @@ function account_register(string $username, string $email, string $password): ar
         return ['error' => 'Username đã tồn tại.', 'status' => 409];
     }
     if (find_user_by_email($email) !== null) {
-        return ['error' => 'Email Gmail này đã được dùng để đăng ký.', 'status' => 409];
+        return ['error' => 'Email này đã được dùng để đăng ký.', 'status' => 409];
     }
     if (!smtp_configured()) {
         return ['error' => 'Chưa cấu hình SMTP nên không thể gửi email xác thực. Vui lòng liên hệ quản trị viên.', 'status' => 503];
@@ -51,7 +51,7 @@ function account_register(string $username, string $email, string $password): ar
 function account_login(string $identifier, string $password): array {
     $user = find_user_by_identifier($identifier);
     if ($user === null || !verify_password($password, (string)$user['password_hash'])) {
-        return ['error' => 'Sai Gmail/username hoặc password.', 'status' => 401];
+        return ['error' => 'Sai email/username hoặc password.', 'status' => 401];
     }
 
     if ((int)$user['email_verified'] !== 1) {

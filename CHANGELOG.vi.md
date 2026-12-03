@@ -6,6 +6,29 @@ phát hành được định nghĩa trong `AGENTS.md`.
 
 ## [Chưa phát hành]
 
+## [1.3.0] - 2026-12-03
+
+### Thay đổi
+
+- Đăng ký giờ chấp nhận mọi địa chỉ email hợp lệ; đã bỏ yêu cầu bắt buộc
+  Gmail và toàn bộ nhãn/thông báo riêng cho Gmail. Tài khoản cũ, xác thực
+  email và đăng nhập thông thường vẫn hoạt động như trước.
+
+### Sửa lỗi
+
+- Khôi phục các thư mục `symfony/cache` và `psr/cache` bị thiếu trong
+  `vendor/` đi kèm repo để bản clone mới chạy được mà không cần Composer;
+  thu hẹp `.gitignore` để chỉ bỏ qua thư mục `/cache/` ở gốc ứng dụng.
+- Ghi đúng yêu cầu runtime thực tế là PHP 8.4.1+ (do các thành phần Symfony
+  đi kèm yêu cầu) và đồng bộ `composer.json`, cả hai tệp README cùng các
+  script khởi chạy/cài đặt theo yêu cầu này.
+
+### Bảo mật
+
+- Cập nhật `symfony/security-core` lên 7.4.25 và `symfony/validator` lên
+  8.1.13 để xử lý CVE-2026-133753 và CVE-2026-123125, đồng thời tạo lại cây
+  `vendor/` đi kèm.
+
 ## [1.2.0] - 2026-08-14
 
 ### Thêm mới
