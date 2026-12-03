@@ -6,6 +6,10 @@ release workflow is defined in `AGENTS.md`.
 
 ## [Unreleased]
 
+### Changed
+
+-Removed Android (Termux) from the Quick Install section in README.md and README.vi.md. The `curl -fsSL ... | bash` command now only covers Linux/mOS.
+
 ## [1.3.0] - 2026-12-03
 
 ### Changed

@@ -79,7 +79,7 @@ No manual setup needed. Run the installer for your OS — it installs PHP (the
 runtime) if missing, clones the source at the latest GitHub release, and
 creates a `videohub` command:
 
-- **Linux / macOS / Android (Termux):**
+- **Linux / macOS:**
 
   ```bash
   curl -fsSL https://raw.githubusercontent.com/fhfjjfjd/video-player-php/main/scripts/install.sh | bash
