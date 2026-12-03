@@ -6,6 +6,10 @@ release workflow is defined in `AGENTS.md`.
 
 ## [Unreleased]
 
+### Changed
+
+-Removed Android (Termux) from the Quick Install section in README.md and README.vi.md. The `curl -fsSL ... | bash` command now only covers Linux/mOS.
+
 ## [1.3.0] - 2026-12-03
 
 ### Changed
@@ -22,6 +26,10 @@ release workflow is defined in `AGENTS.md`.
 - Documented the real runtime requirement as PHP 8.4.1+ (required by the
   bundled Symfony components) and aligned `composer.json`, both README files
   and the start/install scripts with it.
+
+### Patch
+
+- Version bump to 1.3.1 (chore release).
 
 ### Security
 

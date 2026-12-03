@@ -62,7 +62,7 @@ Không cần cấu hình thủ công. Chạy script cài đặt cho hệ điều
 script tự cài PHP (runtime) nếu chưa có, clone mã nguồn tại GitHub release mới
 nhất, và tạo lệnh `videohub`:
 
-- **Linux / macOS / Android (Termux):**
+- **Linux / macOS:**
 
   ```bash
   curl -fsSL https://raw.githubusercontent.com/fhfjjfjd/video-player-php/main/scripts/install.sh | bash

@@ -6,6 +6,10 @@ phát hành được định nghĩa trong `AGENTS.md`.
 
 ## [Chưa phát hành]
 
+### Thay đổi
+
+-Removed Android (Termux) from the Quick Install section in README.md and README.vi.md. The `curl -fsSL ... | bash` command now only covers Linux/mOS.
+
 ## [1.3.0] - 2026-12-03
 
 ### Thay đổi
@@ -22,6 +26,10 @@ phát hành được định nghĩa trong `AGENTS.md`.
 - Ghi đúng yêu cầu runtime thực tế là PHP 8.4.1+ (do các thành phần Symfony
   đi kèm yêu cầu) và đồng bộ `composer.json`, cả hai tệp README cùng các
   script khởi chạy/cài đặt theo yêu cầu này.
+
+### Patch
+
+- Bump phiên bản lên 1.3.1 (release giữ bản).
 
 ### Bảo mật
 
