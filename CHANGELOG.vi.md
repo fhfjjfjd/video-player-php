@@ -23,11 +23,21 @@ phát hành được định nghĩa trong `AGENTS.md`.
   đi kèm yêu cầu) và đồng bộ `composer.json`, cả hai tệp README cùng các
   script khởi chạy/cài đặt theo yêu cầu này.
 
+### Patch
+
+- Bump phiên bản lên 1.3.1 (release giữ bản).
+
 ### Bảo mật
 
 - Cập nhật `symfony/security-core` lên 7.4.25 và `symfony/validator` lên
   8.1.13 để xử lý CVE-2026-133753 và CVE-2026-123125, đồng thời tạo lại cây
   `vendor/` đi kèm.
+
+## [1.3.1] - 2026-12-03
+
+### Thay đổi
+
+- Bump version lên 1.3.1.
 
 ## [1.2.0] - 2026-08-14
 

@@ -23,11 +23,21 @@ release workflow is defined in `AGENTS.md`.
   bundled Symfony components) and aligned `composer.json`, both README files
   and the start/install scripts with it.
 
+### Patch
+
+- Version bump to 1.3.1 (chore release).
+
 ### Security
 
 - Updated `symfony/security-core` to 7.4.25 and `symfony/validator` to 8.1.13
   to address CVE-2026-133753 and CVE-2026-123125, and regenerated the bundled
   `vendor/` tree.
+
+## [1.3.1] - 2026-12-03
+
+### Changed
+
+- Bumped version to 1.3.1.
 
 ## [1.2.0] - 2026-08-14
 
