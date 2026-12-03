@@ -10,6 +10,12 @@ release workflow is defined in `AGENTS.md`.
 
 -Removed Android (Termux) from the Quick Install section in README.md and README.vi.md. The `curl -fsSL ... | bash` command now only covers Linux/mOS.
 
+### Security
+
+- Added video file extension validation to block dangerous extensions (php, phtml, pht, shtml, cgi, pl, py, rb, sh, bat, cmd) in upload handling.
+
+## [1.4.0] - 2026-12-03
+
 ## [1.3.0] - 2026-12-03
 
 ### Changed

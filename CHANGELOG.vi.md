@@ -10,6 +10,10 @@ phát hành được định nghĩa trong `AGENTS.md`.
 
 -Removed Android (Termux) from the Quick Install section in README.md and README.vi.md. The `curl -fsSL ... | bash` command now only covers Linux/mOS.
 
+### Bảo mật
+
+- Thêm kiểm tra phần mở rộng file video để block các extension nguy hiểm (php, phtml, pht, shtml, cgi, pl, py, rb, sh, bat, cmd).
+
 ## [1.3.0] - 2026-12-03
 
 ### Thay đổi
