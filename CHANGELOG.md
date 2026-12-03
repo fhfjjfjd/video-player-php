@@ -37,12 +37,6 @@ release workflow is defined in `AGENTS.md`.
   to address CVE-2026-133753 and CVE-2026-123125, and regenerated the bundled
   `vendor/` tree.
 
-## [1.3.1] - 2026-12-03
-
-### Changed
-
-- Bumped version to 1.3.1.
-
 ## [1.2.0] - 2026-08-14
 
 ### Added

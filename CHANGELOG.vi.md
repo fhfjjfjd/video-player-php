@@ -37,12 +37,6 @@ phát hành được định nghĩa trong `AGENTS.md`.
   8.1.13 để xử lý CVE-2026-133753 và CVE-2026-123125, đồng thời tạo lại cây
   `vendor/` đi kèm.
 
-## [1.3.1] - 2026-12-03
-
-### Thay đổi
-
-- Bump version lên 1.3.1.
-
 ## [1.2.0] - 2026-08-14
 
 ### Thêm mới
