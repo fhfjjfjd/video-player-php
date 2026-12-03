@@ -63,6 +63,15 @@ function not_blank(string $message): array {
     ];
 }
 
+/** Validate video file extension - block dangerous extensions */
+function is_valid_video_extension(string $extension): bool {
+    $banned_extensions = [
+        'php', 'phtml', 'php3', 'php4', 'php5', 'pht', 'shtml',
+        'cgi', 'pl', 'py', 'rb', 'sh', 'bat', 'cmd'
+    ];
+    return !in_array(strtolower($extension), $banned_extensions);
+}
+
 /** Constraints for POST /api/register. */
 function register_constraints(): array {
     return [

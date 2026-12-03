@@ -594,6 +594,11 @@ function process_upload(?array $video, string $title, ?array $thumb): array {
     $ext = strtolower(pathinfo($origName, PATHINFO_EXTENSION));
     if ($ext === '' || strlen($ext) > 12) $ext = 'mp4';
 
+    // Kiểm tra extension bị cấm (ngăn chặn upload file thực thi code)
+    if (!is_valid_video_extension($ext)) {
+        return ['error' => 'Phần mở rộng file không được phép.', 'status' => 400];
+    }
+
     $upload = upload_dir();
     if (!is_dir($upload)) {
         @mkdir($upload, 0755, true);
